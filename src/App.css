@@ -327,3 +327,74 @@ footer {
     font-size: 12px;
   }
 }
+
+/* SKILLS IMPROVEMENTS */
+.skills-intro {
+  color: #94a3b8;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.skill-card img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover img {
+  transform: scale(1.1);
+}
+
+.skill-card h3 {
+  font-size: 17px;
+  margin-top: 5px;
+}
+
+/* PROFESSIONAL CONTACT SECTION */
+.contact {
+  text-align: center;
+}
+
+.contact > p:not(.section-label) {
+  margin: 0 auto;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.contact-links a {
+  display: inline-block;
+  padding: 13px 24px;
+  border: 1px solid #38bdf8;
+  border-radius: 7px;
+  color: #38bdf8;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact-links a:hover {
+  background: #38bdf8;
+  color: #08111f;
+  transform: translateY(-3px);
+}
+
+/* FIX CONTACT BUTTON TEXT */
+.contact-links a {
+  color: #38bdf8;
+  background: transparent;
+  min-width: 130px;
+  text-align: center;
+}
+
+.contact-links a:hover {
+  color: #08111f;
+  background: #38bdf8;
+}
+
